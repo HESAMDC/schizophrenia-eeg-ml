@@ -1,0 +1,17 @@
+# Required
+numpy>=1.22
+scipy>=1.8
+pandas>=1.4
+scikit-learn>=1.1
+matplotlib>=3.5
+joblib>=1.1
+
+# Optional; each enables one capability, and the notebook reports which are
+# missing at startup. See the table in README.md.
+numba>=0.56        # JIT for the entropy measures: same results, ~50x faster
+h5py>=3.6          # MATLAB v7.3 (.mat) recordings
+PyWavelets>=1.3    # wavelet features and wavelet-packet sub-bands
+xgboost>=1.6       # one of the 19 classifiers
+lightgbm>=3.3      # one of the 19 classifiers
+shap>=0.41         # SHAP attribution; permutation importance is used without it
+tabulate>=0.9      # prettier Markdown tables from to_markdown()
