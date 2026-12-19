@@ -129,10 +129,24 @@ figures/       the figures
 
 ## Citing
 
-If you use this code, please cite the preprint. (Add the DOI and the full
-reference here once it is assigned.)
+If you use this code, please cite the preprint:
+
+> Ghasri, A., Bagherzadeh, …, Farrokhshad, …  *[paper title]*.
+> Research Square, 2026. https://doi.org/10.21203/rs.3.rs-10541633/v1
+
+```bibtex
+@article{ghasri2026schizophrenia,
+  title   = {[paper title]},
+  author  = {Ghasri, Amirhesam and ...},
+  journal = {Research Square},
+  year    = {2026},
+  doi     = {10.21203/rs.3.rs-10541633/v1}
+}
+```
+
+This repository accompanies the preprint. When the peer-reviewed version
+appears, this section will be updated to point to it.
 
 ## Licence
 
-(Add one before publishing. MIT or BSD-3-Clause is usual for analysis code; a
-repository with no licence file grants no rights to anyone who finds it.)
+MIT — see [LICENSE](LICENSE).
