@@ -132,10 +132,6 @@ figures/       the figures
 The code in this repository was written by Amirhesam Ghasri,
 Fatemeh Farokhshad and Sara Bagherzadeh, who hold its copyright.
 
-It accompanies a study by Mohammadreza Norouzi, Fatemeh Farokhshad,
-Amirhesam Ghasri, Sara Bagherzadeh, Pouya Tolou Kouroshi and Ahmad Shalbaf;
-the full reference is below.
-
 ## Citing
 
 If you use this code, please cite the preprint:
