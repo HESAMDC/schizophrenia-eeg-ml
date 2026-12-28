@@ -127,26 +127,43 @@ results/       tables, checkpoints, models, metadata, report.html
 figures/       the figures
 ```
 
+## Authors
+
+The code in this repository was written by Amirhesam Ghasri,
+Fatemeh Farokhshad and Sara Bagherzadeh, who hold its copyright.
+
+It accompanies a study by Mohammadreza Norouzi, Fatemeh Farokhshad,
+Amirhesam Ghasri, Sara Bagherzadeh, Pouya Tolou Kouroshi and Ahmad Shalbaf;
+the full reference is below.
+
 ## Citing
 
 If you use this code, please cite the preprint:
 
-> Ghasri, A., Bagherzadeh, …, Farrokhshad, …  *[paper title]*.
-> Research Square, 2026. https://doi.org/10.21203/rs.3.rs-10541633/v1
+> Norouzi M, Farokhshad F, Ghasri A, Bagherzadeh S, Tolou Kouroshi P, Shalbaf A.
+> *An explainable hierarchical machine learning framework for schizophrenia
+> biomarker detection based on electroencephalogram signals.*
+> Research Square, 1 September 2026.
+> https://doi.org/10.21203/rs.3.rs-10541633/v1
 
 ```bibtex
-@article{ghasri2026schizophrenia,
-  title   = {[paper title]},
-  author  = {Ghasri, Amirhesam and ...},
+@article{norouzi2026explainable,
+  title   = {An explainable hierarchical machine learning framework for
+             schizophrenia biomarker detection based on electroencephalogram
+             signals},
+  author  = {Norouzi, Mohammadreza and Farokhshad, Fatemeh and
+             Ghasri, Amirhesam and Bagherzadeh, Sara and
+             Tolou Kouroshi, Pouya and Shalbaf, Ahmad},
   journal = {Research Square},
   year    = {2026},
   doi     = {10.21203/rs.3.rs-10541633/v1}
 }
 ```
 
-This repository accompanies the preprint. When the peer-reviewed version
-appears, this section will be updated to point to it.
+This repository accompanies the preprint. The DOI above is permanent and will
+keep resolving to the preprint; when the peer-reviewed version appears it will
+receive a DOI of its own and this section will be updated to point to it.
 
 ## Licence
 
-MIT — see [LICENSE](LICENSE).
+MIT - see [LICENSE](LICENSE).
